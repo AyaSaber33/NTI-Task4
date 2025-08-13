@@ -31,6 +31,9 @@ a{
 .justify-content-between{
     justify-content: space-between;
 }
+.justify-content-around{
+    justify-content: space-around;
+}
 .bg-white{
     background-color: white;
 }
@@ -42,10 +45,57 @@ a{
     border-radius: 8%;
     padding: 4% 11%;
 }
-
+.w-100{
+    width: 100%;
+}
+.h-100v{
+    height: 100vh;
+}
+.overflow-hidden{
+    overflow:hidden;
+}
+.pos-abs{
+    position: absolute;
+}
+.pos-rel{
+    position: relative;
+}
+.text-light-grey{
+    color: #312f2f;
+}
+.w-34{
+    width: 34%;
+}
+.w-30{
+    width: 30%;
+}
+.text-white{
+    color: white;
+}
+.fs-21{
+    font-size: 21px;
+}
+.fs-24{
+    font-size: 24px;
+}
+.fw-600{
+    font-weight: 600;
+}
+.rotate-90{
+    transform: rotate(90deg);
+}
+.w-10{
+    width: 10%;
+}
+.gap-3{
+    gap: 3%;
+}
+.text-grey{
+    color: grey;
+}
 /* custom style */
 nav ul{
-    width: 50%;
+    width: 52%;
     margin-left: 15%;
 }
 nav{
@@ -55,7 +105,56 @@ nav{
 nav ul li{
     margin-right: 4%;
 }
+.landing{
+    height: calc(100vh - 105px);
+}
 .div-button{
     width: 30%;
     margin-left: 3%;
+}
+.bg-img{
+    background-image: url(./images/pexels-pixabay-258160.jpg);
+    height: 100%;
+}
+.div-sec1{
+    left: 25%;
+    background-size: cover;
+}
+.div2-sec1{
+    left: 13%;
+    top: 12%;
+}
+.p-find{
+    font-size: 47px;
+    font-weight: 600;
+    margin-bottom: 8%;
+}
+.input-search{
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+    border: none;
+    padding: 5% 28% 5% 8%;
+}
+.btn-search{
+    border: none;
+    padding: 2% 7%;
+    border-radius: 4%;
+}
+.div2-sec1 i{
+    font-size: 15px;
+    color: grey;
+    left: 3%;
+    top: 82%;
+}
+.div3-sec1{
+    align-items: center;
+    height: 9vh;
+    width: 40%;
+    right: 0;
+    bottom: 0;
+}
+.div-scroll{
+    top: 88%;
+}
+.h-calc{
+    height: calc(100vh - 45px);
 }
